@@ -69,7 +69,7 @@ ollama pull llama3.2
 # Windows — download from https://ollama.com
 ```
 
-Without Ollama, JobPilot uses keyword-based scoring — still effective, just less nuanced.
+Without Ollama, JobPilot uses keyword-based scoring, still effective, just less nuanced.
 
 ### 3. Run
 
@@ -80,6 +80,13 @@ python jobpilot.py
 Open **http://localhost:5000** in your browser. That's it.
 
 ---
+### 4. Using the app
+
+1. Open terminal (im using a mac)
+2. run commands below
+    1. cd ~/Desktop
+python3.13 jobpilot.py
+    2. open new tab, and input " http://localhost:5000 "
 
 ## Usage
 
