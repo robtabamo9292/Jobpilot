@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
-JobPilot scrapes LinkedIn and Indeed, scores every listing against your profile with local AI (Ollama), tracks what you've already seen so you only review **new** jobs, and runs on a schedule — all from a clean web UI that anyone can use.
+JobPilot scrapes LinkedIn and Indeed, scores every listing against your profile with local AI (Ollama), tracks what you've already seen so you only review **new** jobs, and runs on a schedule all from a clean web UI that anyone can use.
 
 ```
 pip install python-jobspy flask openpyxl requests schedule
