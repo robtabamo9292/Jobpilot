@@ -13,6 +13,7 @@ pip install python-jobspy flask openpyxl requests schedule
 python jobpilot.py
 # → open http://localhost:5000
 ```
+![JobPilot Demo](screenshot.png)
 
 ---
 
